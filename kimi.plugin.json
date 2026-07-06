@@ -1,0 +1,8 @@
+{
+  "name": "provider-sync",
+  "version": "0.2.0",
+  "description": "Manage OpenAI-compatible third-party providers, sync /models aliases, and auto-enable Kimi /effort for GPT models.",
+  "keywords": ["provider", "models", "openai", "sync", "effort"],
+  "license": "MIT",
+  "commands": "./commands"
+}
